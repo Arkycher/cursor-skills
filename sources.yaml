@@ -1,0 +1,26 @@
+sources:
+- name: superpowers
+  type: git
+  enabled: true
+  repo: https://github.com/obra/superpowers
+  branch: main
+  path: skills
+- name: local
+  type: local
+  enabled: true
+  path: sources/local
+- name: skill-test-case-generator
+  type: git
+  enabled: true
+  repo: ssh://git@gitea.gz4399.com:43999/4399OM/skill-test-case-generator.git
+  branch: master
+  path: test-case-generator
+- name: anthropic-skills
+  type: git
+  enabled: true
+  repo: https://github.com/anthropics/skills.git
+  branch: main
+  path: skills
+enabledSkills:
+  anthropic-skills:
+  - pdf
